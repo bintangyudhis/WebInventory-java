@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/kategori/GoHapusKategoriAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/pengguna/SavePenggunaAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/barang/GoHapusBarangAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/model/Transaksi.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/service/DatabaseHelper.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/pengguna/GoHapusPenggunaAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/model/Pengguna.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/model/Kategori.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/pengguna/GoTambahPenggunaAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/kategori/SaveEditKategoriAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/barang/SaveEditBarangAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/model/Barang.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/pengguna/GoPenggunaAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/controller/ControllerServlet.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/barang/SaveBarangAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/kategori/GoUbahKategoriAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/web/META-INF/context.xml</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/service/KategoriService.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/kategori/GoKategoriAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/barang/GoTambahBarangAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/service/TransaksiService.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/action/barang/GoUbahBarangAction.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/service/BarangService.java</file>
+            <file>file:/D:/Dokumen/SEMESTER%204/Pemrograman%20Berorientasi%20Objek/TugasBesar/TugasBesar/src/java/com/mvc/crud/service/PenggunaService.java</file>
+        </group>
+    </open-files>
+</project-private>
